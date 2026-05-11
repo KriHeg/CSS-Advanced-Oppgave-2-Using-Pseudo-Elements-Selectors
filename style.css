@@ -1,0 +1,27 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+section {
+  display: flex;
+}
+
+div {
+  padding: 10px;
+}
+
+h1::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 4px;
+  background-color: crimson;
+  border-radius: 2px;
+}
+p::after {
+  content: "*";
+  font-size: 20px;
+  color: blue;
+}
